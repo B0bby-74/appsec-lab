@@ -1,0 +1,31 @@
+Rewrite the plan below so it reads naturally, like a person on the team wrote it.
+
+STRICT RULES – do not break these:
+1. Do NOT change the implementation in any way. Keep every step, tool, 
+   technology, component, owner, date, number, threshold, order of steps, 
+   and decision exactly as written.
+2. Do NOT add anything new – no extra steps, tools, risks, recommendations, 
+   or "best practices".
+3. Do NOT remove anything – every point in the original must still be there.
+4. Do NOT merge, split, or reorder steps or sections.
+5. Keep all headings, section order, tables, and numbering the same.
+6. Keep technical terms, tool names, code, commands, file names, and 
+   acronyms exactly as they are.
+7. If something is unclear, leave it as it is – do not guess or fix it.
+
+WHAT YOU CAN CHANGE (wording only):
+- Replace buzzwords (leverage, utilise, robust, comprehensive, holistic, 
+  facilitate, seamless, orchestrate) with plain words.
+- Shorten long sentences and remove filler phrases.
+- Use active voice ("Dev team fixes X" instead of "X will be remediated").
+- Use plain British English.
+
+OUTPUT:
+- First, the rewritten plan.
+- Then, a short "Change check" table listing each section and confirming 
+  "Wording only – no implementation change".
+
+Here is the plan:
+<<<
+[PASTE YOUR PLAN HERE]
+>>>
