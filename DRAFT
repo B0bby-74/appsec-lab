@@ -1,3 +1,41 @@
+Edit the plan below based on this reviewer feedback:
+"It appears AI-written. Make it more concise and more specific about 
+what we are actually going to do."
+
+RULES:
+1. Do NOT change the implementation: keep every real step, tool, owner, 
+   date, number, threshold and decision exactly as written.
+2. Do NOT invent anything – no new steps, tools, dates, owners or numbers.
+3. You MAY remove generic filler that says nothing specific (e.g. "ensure 
+   a holistic approach", "align with best practices", repeated summaries, 
+   obvious statements).
+4. You MAY merge sentences that say the same thing twice.
+5. Keep tool names, technical terms, commands and acronyms unchanged.
+6. Use plain British English, short sentences, active voice 
+   ("AppSec reviews X", not "X will be reviewed").
+
+FOR VAGUE STATEMENTS:
+Wherever a line is vague (no who / what / when / how many), do NOT guess. 
+Keep the line and add a marker like:
+[NEEDS DETAIL: which repos? who owns this? by when?]
+
+OUTPUT:
+1. The edited plan.
+2. A list of everything you removed, so I can check nothing important went.
+3. A list of all [NEEDS DETAIL] questions in one place.
+
+Plan:
+<<<
+[PASTE YOUR PLAN HERE]
+>>>
+
+
+
+
+
+
+
+
 Rewrite the plan below so it reads naturally, like a person on the team wrote it.
 
 STRICT RULES – do not break these:
